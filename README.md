@@ -1,5 +1,7 @@
 # js-contrib
 
+> **Archive (read-only).** js-contrib up to its last release, v1.9: the tag `v1.9` is that release, `main` adds only this note. The repository itself moved to the glacier-hic organization and continues as [GLACIER](https://github.com/glacier-hic/glacier) (the stack, pyglacier, the production drivers) and [glacier-contrib](https://github.com/glacier-hic/glacier-contrib) (FastHydro, FnoHydro, PyFNOHydro, Visualization); its tag `v1.9` there is the same commit. The documentation of v1.9 stays at <https://jhputschke.github.io/js-contrib/>. The install instructions below fetch `jhputschke/js-contrib` (X-SCAPE's `get_js_contrib.sh`), which now redirects to glacier-contrib, whose default branch is GLACIER's: for v1.9, check out the tag `v1.9` there, or clone this archive.
+
 > **Documentation: <https://jhputschke.github.io/js-contrib/>**: why js-contrib exists, the
 > physics, GPU acceleration, step-by-step installs (container, Mac wheel, analysis venv,
 > conda), running the productions, analysing the files, and Python modules with PyTorch.
